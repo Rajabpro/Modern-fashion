@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MODA Fashion | Men, Ladies &amp; Kids Clothing</title>
+  <meta name="description" content="Shop the latest men's, ladies' and kids' fashion at MODA. Premium quality, modern styles and timeless looks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER / MENU ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">MODA <small>Fashion</small></a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main menu">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-icons">
+        <a href="#shop" aria-label="Search products">&#128269;</a>
+        <a href="#contact" aria-label="Account">&#128100;</a>
+        <a href="#shop" class="cart" aria-label="Cart">&#128717;<span id="cart-count">0</span></a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HOME / HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">New season collection</p>
+          <h1>Style Speaks <br><span>Louder</span> Than Words</h1>
+          <p>Discover the latest fashion trends for men, ladies and kids. Premium quality, modern styles and timeless looks &mdash; all in one place.</p>
+          <a href="#shop" class="btn">Shop Now &rarr;</a>
+        </div>
+        <div class="hero-photo">
+          <img src="images/hero.jpg" alt="Man wearing a black overshirt and beige trousers">
+          <p class="script">Better Style, Bigger Goals</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUICK CATEGORY ICONS ============ -->
+    <section class="quick-links container" aria-label="Shop by type">
+      <a href="#shop" data-filter="all"><span class="circle">&#128085;</span>T-Shirts<small>Shop Now &rarr;</small></a>
+      <a href="#shop" data-filter="all"><span class="circle">&#129509;</span>Shirts<small>Shop Now &rarr;</small></a>
+      <a href="#shop" data-filter="all"><span class="circle">&#129413;</span>Jackets<small>Shop Now &rarr;</small></a>
+      <a href="#shop" data-filter="all"><span class="circle">&#128086;</span>Pants<small>Shop Now &rarr;</small></a>
+      <a href="#shop" data-filter="all"><span class="circle">&#128095;</span>Shoes<small>Shop Now &rarr;</small></a>
+      <a href="#shop" data-filter="all"><span class="circle">&#129506;</span>Accessories<small>Shop Now &rarr;</small></a>
+    </section>
+
+    <!-- ============ CATEGORIES: MEN / LADIES / KIDS ============ -->
+    <section id="categories" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow dark">Shop by category</p>
+          <h2>Wear for Everyone</h2>
+        </div>
+      </div>
+
+      <div class="category-grid">
+        <a href="#shop" class="category-card" data-filter="men">
+          <img src="images/cat-men.svg" alt="Men wear">
+          <div><h3>Men Wear</h3><p>Hoodies, shirts, jackets &amp; more</p><span>Shop Men &rarr;</span></div>
+        </a>
+        <a href="#shop" class="category-card" data-filter="ladies">
+          <img src="images/cat-ladies.svg" alt="Ladies wear">
+          <div><h3>Ladies Wear</h3><p>Dresses, blouses, coats &amp; jeans</p><span>Shop Ladies &rarr;</span></div>
+        </a>
+        <a href="#shop" class="category-card" data-filter="kids">
+          <img src="images/cat-kids.svg" alt="Kids wear">
+          <div><h3>Kids Wear</h3><p>Soft, tough and made for play</p><span>Shop Kids &rarr;</span></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ SHOP / BEST SELLERS ============ -->
+    <section id="shop" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow dark">Featured products</p>
+          <h2>Best Sellers</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="men">Men</button>
+          <button class="filter" data-filter="ladies">Ladies</button>
+          <button class="filter" data-filter="kids">Kids</button>
+        </div>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="product" data-category="men">
+          <div class="product-img">
+            <span class="badge">-20%</span>
+            <img src="images/men-hoodie.jpg" alt="Essential Hoodie" loading="lazy">
+            <button class="wish" aria-label="Add Essential Hoodie to wishlist">&#9825;</button>
+          </div>
+          <h3>Essential Hoodie</h3>
+          <p class="price"><strong>$39.99</strong> <del>$49.99</del></p>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(124)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#111" title="Colour option"></span><span class="swatch" style="background:#b8b8b8" title="Colour option"></span><span class="swatch" style="background:#777" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+
+        <article class="product" data-category="men">
+          <div class="product-img">
+            <img src="images/men-shirt.jpg" alt="Oversized Shirt" loading="lazy">
+            <button class="wish" aria-label="Add Oversized Shirt to wishlist">&#9825;</button>
+          </div>
+          <h3>Oversized Shirt</h3>
+          <p class="price"><strong>$34.99</strong></p>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(98)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#c9b29a" title="Colour option"></span><span class="swatch" style="background:#e4dcd2" title="Colour option"></span><span class="swatch" style="background:#111" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+
+        <article class="product" data-category="men">
+          <div class="product-img">
+            <img src="images/men-puffer.jpg" alt="Puffer Jacket" loading="lazy">
+            <button class="wish" aria-label="Add Puffer Jacket to wishlist">&#9825;</button>
+          </div>
+          <h3>Puffer Jacket</h3>
+          <p class="price"><strong>$79.99</strong></p>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(76)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#1b2030" title="Colour option"></span><span class="swatch" style="background:#4a5238" title="Colour option"></span><span class="swatch" style="background:#4a4f4a" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+
+        <article class="product" data-category="men">
+          <div class="product-img">
+            <img src="images/men-cargo.jpg" alt="Cargo Pants" loading="lazy">
+            <button class="wish" aria-label="Add Cargo Pants to wishlist">&#9825;</button>
+          </div>
+          <h3>Cargo Pants</h3>
+          <p class="price"><strong>$44.99</strong></p>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(62)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#111" title="Colour option"></span><span class="swatch" style="background:#4a5238" title="Colour option"></span><span class="swatch" style="background:#b8b8b8" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+
+        <article class="product" data-category="ladies">
+          <div class="product-img">
+            <span class="badge">-20%</span>
+            <img src="images/women-dress.svg" alt="Summer Wrap Dress" loading="lazy">
+            <button class="wish" aria-label="Add Summer Wrap Dress to wishlist">&#9825;</button>
+          </div>
+          <h3>Summer Wrap Dress</h3>
+          <p class="price"><strong>$42.99</strong> <del>$54.99</del></p>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(88)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#9c5b5b" title="Colour option"></span><span class="swatch" style="background:#e8d5cf" title="Colour option"></span><span class="swatch" style="background:#111" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+
+        <article class="product" data-category="ladies">
+          <div class="product-img">
+            <img src="images/women-blouse.svg" alt="Linen Blouse" loading="lazy">
+            <button class="wish" aria-label="Add Linen Blouse to wishlist">&#9825;</button>
+          </div>
+          <h3>Linen Blouse</h3>
+          <p class="price"><strong>$29.99</strong></p>
+          <p class="stars" aria-label="4 out of 5 stars">★★★★☆ <span>(54)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#5f7a62" title="Colour option"></span><span class="swatch" style="background:#fff" title="Colour option"></span><span class="swatch" style="background:#c9b29a" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+
+        <article class="product" data-category="ladies">
+          <div class="product-img">
+            <img src="images/women-coat.svg" alt="Camel Trench Coat" loading="lazy">
+            <button class="wish" aria-label="Add Camel Trench Coat to wishlist">&#9825;</button>
+          </div>
+          <h3>Camel Trench Coat</h3>
+          <p class="price"><strong>$89.99</strong></p>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(41)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#8a6f4d" title="Colour option"></span><span class="swatch" style="background:#111" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+
+        <article class="product" data-category="ladies">
+          <div class="product-img">
+            <img src="images/women-jeans.svg" alt="High-Waist Jeans" loading="lazy">
+            <button class="wish" aria-label="Add High-Waist Jeans to wishlist">&#9825;</button>
+          </div>
+          <h3>High-Waist Jeans</h3>
+          <p class="price"><strong>$47.99</strong></p>
+          <p class="stars" aria-label="4 out of 5 stars">★★★★☆ <span>(110)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#3f5576" title="Colour option"></span><span class="swatch" style="background:#111" title="Colour option"></span><span class="swatch" style="background:#b8c4d6" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+
+        <article class="product" data-category="kids">
+          <div class="product-img">
+            <img src="images/kids-tee.svg" alt="Kids Graphic Tee" loading="lazy">
+            <button class="wish" aria-label="Add Kids Graphic Tee to wishlist">&#9825;</button>
+          </div>
+          <h3>Kids Graphic Tee</h3>
+          <p class="price"><strong>$14.99</strong></p>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(67)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#d08a2e" title="Colour option"></span><span class="swatch" style="background:#fff" title="Colour option"></span><span class="swatch" style="background:#3d7fa3" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+
+        <article class="product" data-category="kids">
+          <div class="product-img">
+            <span class="badge">-15%</span>
+            <img src="images/kids-hoodie.svg" alt="Kids Zip Hoodie" loading="lazy">
+            <button class="wish" aria-label="Add Kids Zip Hoodie to wishlist">&#9825;</button>
+          </div>
+          <h3>Kids Zip Hoodie</h3>
+          <p class="price"><strong>$24.99</strong> <del>$29.99</del></p>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(49)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#3d7fa3" title="Colour option"></span><span class="swatch" style="background:#111" title="Colour option"></span><span class="swatch" style="background:#c2577a" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+
+        <article class="product" data-category="kids">
+          <div class="product-img">
+            <img src="images/kids-dress.svg" alt="Party Dress" loading="lazy">
+            <button class="wish" aria-label="Add Party Dress to wishlist">&#9825;</button>
+          </div>
+          <h3>Party Dress</h3>
+          <p class="price"><strong>$26.99</strong></p>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(38)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#c2577a" title="Colour option"></span><span class="swatch" style="background:#f1d6df" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+
+        <article class="product" data-category="kids">
+          <div class="product-img">
+            <img src="images/kids-shorts.svg" alt="Play Shorts" loading="lazy">
+            <button class="wish" aria-label="Add Play Shorts to wishlist">&#9825;</button>
+          </div>
+          <h3>Play Shorts</h3>
+          <p class="price"><strong>$12.99</strong></p>
+          <p class="stars" aria-label="4 out of 5 stars">★★★★☆ <span>(72)</span></p>
+          <div class="swatches"><span class="swatch" style="background:#5c9a4a" title="Colour option"></span><span class="swatch" style="background:#3d7fa3" title="Colour option"></span><span class="swatch" style="background:#d08a2e" title="Colour option"></span></div>
+          <button class="btn btn-small add-to-cart">Add to cart</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROMO BANNERS ============ -->
+    <section class="banners">
+      <div class="banner banner-light">
+        <img src="images/banner-classic.jpg" alt="Folded knitted sweaters">
+        <div class="banner-text">
+          <p class="eyebrow dark">Premium quality</p>
+          <h2>Classic Styles <br>for Every Occasion</h2>
+          <a href="#categories" class="btn">Shop Collection &rarr;</a>
+        </div>
+      </div>
+      <div class="banner banner-dark">
+        <img src="images/banner-shoes.jpg" alt="White sneakers">
+        <div class="banner-text">
+          <p class="eyebrow">Step into style</p>
+          <h2>New Arrivals</h2>
+          <p>Fresh looks. Modern vibes.</p>
+          <a href="#shop" class="btn btn-outline">Shop Now &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section container about">
+      <div>
+        <p class="eyebrow dark">About us</p>
+        <h2>Dress well. Live better.</h2>
+        <p>MODA started with a simple idea: good clothes should be easy to find and fair to buy. We design everyday pieces for men, ladies and kids using durable fabrics, clean cuts and colours that go with everything.</p>
+        <p>Every item is checked for quality before it ships, and if it doesn&rsquo;t fit or feel right, you can return it within 30 days.</p>
+      </div>
+      <ul class="stats">
+        <li><strong>10k+</strong> Happy customers</li>
+        <li><strong>500+</strong> Styles in stock</li>
+        <li><strong>3</strong> Collections: Men, Ladies, Kids</li>
+        <li><strong>30 days</strong> Easy returns</li>
+      </ul>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="features container" aria-label="Our promises">
+      <div><span>&#128666;</span><h4>Free Shipping</h4><p>On orders over $50</p></div>
+      <div><span>&#128274;</span><h4>Secure Payment</h4><p>100% secure checkout</p></div>
+      <div><span>&#128260;</span><h4>Easy Returns</h4><p>30-day returns policy</p></div>
+      <div><span>&#127911;</span><h4>24/7 Support</h4><p>We&rsquo;re here to help</p></div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section container contact">
+      <div>
+        <p class="eyebrow dark">Contact</p>
+        <h2>Get in touch</h2>
+        <p>Questions about an order, sizes or delivery? Send us a message and we&rsquo;ll reply within one working day.</p>
+        <ul class="contact-list">
+          <li><strong>Address:</strong> 12 Fashion Street, Your City</li>
+          <li><strong>Phone:</strong> <a href="tel:+10000000000">+1 000 000 0000</a></li>
+          <li><strong>Email:</strong> <a href="mailto:hello@moda.com">hello@moda.com</a></li>
+          <li><strong>Hours:</strong> Mon&ndash;Sat, 9:00 am &ndash; 6:00 pm</li>
+        </ul>
+      </div>
+
+      <!-- Netlify forms: submissions appear in your Netlify dashboard -->
+      <form name="contact" method="POST" data-netlify="true" class="contact-form">
+        <input type="hidden" name="form-name" value="contact">
+        <label>Your name <input type="text" name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Message <textarea name="message" rows="4" required></textarea></label>
+        <button type="submit" class="btn">Send message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo">MODA <small>Fashion</small></a>
+        <p class="tagline">Dress well. Live better.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Categories</h4>
+        <a href="#categories">Men Wear</a><a href="#categories">Ladies Wear</a><a href="#categories">Kids Wear</a>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social">
+          <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="X">X</a><a href="#" aria-label="Pinterest">P</a>
+        </div>
+      </div>
+      <div>
+        <h4>Subscribe to our newsletter</h4>
+        <p class="small">Get the latest updates, offers and style tips.</p>
+        <form class="newsletter" name="newsletter" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="newsletter">
+          <input type="email" name="email" placeholder="Your email address" aria-label="Email address" required>
+          <button type="submit" aria-label="Subscribe">&rarr;</button>
+        </form>
+      </div>
+    </div>
+    <p class="copyright container">&copy; <span id="year">2026</span> Moda. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
